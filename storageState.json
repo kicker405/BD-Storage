@@ -1,0 +1,105 @@
+{
+  "cookies": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "value": "d8af4552-8d5b-4afd-b3f0-3ce040365d63",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AUTH_SESSION_ID_LEGACY",
+      "value": "d8af4552-8d5b-4afd-b3f0-3ce040365d63",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5YTNiNWY1Zi05ZGZkLTRiOGYtODE4My03MDljMTcxMTRiMzMifQ.eyJleHAiOjE3NTYzMjAwNzMsImlhdCI6MTc1NjI4NDA3MywianRpIjoiMjBmYTIyYjUtMzIyMi00ZWZkLTkwNDItMzllNWZhZTkwYTFjIiwiaXNzIjoiaHR0cHM6Ly9rZXljbG9hay5idXJ3b3JsZC5ydS9yZWFsbXMvbWFzdGVyIiwic3ViIjoiZjo2M2RiYjJmMC0xZmU1LTRlYWItOWUyMS04N2QyZWYxZWExYTU6cm10IiwidHlwIjoiU2VyaWFsaXplZC1JRCIsInNlc3Npb25fc3RhdGUiOiJkOGFmNDU1Mi04ZDViLTRhZmQtYjNmMC0zY2UwNDAzNjVkNjMiLCJzaWQiOiJkOGFmNDU1Mi04ZDViLTRhZmQtYjNmMC0zY2UwNDAzNjVkNjMiLCJzdGF0ZV9jaGVja2VyIjoiYXJhcG9zT2drQ3N6NkN1NldKaUJnUHhLcmFCVnd4RHViOUV0Z1UwMkgxZyJ9.m6oOz7GGJkLUEJ6bGWJG3lQYdPo1B1_Wix2iSy728F8",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY_LEGACY",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5YTNiNWY1Zi05ZGZkLTRiOGYtODE4My03MDljMTcxMTRiMzMifQ.eyJleHAiOjE3NTYzMjAwNzMsImlhdCI6MTc1NjI4NDA3MywianRpIjoiMjBmYTIyYjUtMzIyMi00ZWZkLTkwNDItMzllNWZhZTkwYTFjIiwiaXNzIjoiaHR0cHM6Ly9rZXljbG9hay5idXJ3b3JsZC5ydS9yZWFsbXMvbWFzdGVyIiwic3ViIjoiZjo2M2RiYjJmMC0xZmU1LTRlYWItOWUyMS04N2QyZWYxZWExYTU6cm10IiwidHlwIjoiU2VyaWFsaXplZC1JRCIsInNlc3Npb25fc3RhdGUiOiJkOGFmNDU1Mi04ZDViLTRhZmQtYjNmMC0zY2UwNDAzNjVkNjMiLCJzaWQiOiJkOGFmNDU1Mi04ZDViLTRhZmQtYjNmMC0zY2UwNDAzNjVkNjMiLCJzdGF0ZV9jaGVja2VyIjoiYXJhcG9zT2drQ3N6NkN1NldKaUJnUHhLcmFCVnd4RHViOUV0Z1UwMkgxZyJ9.m6oOz7GGJkLUEJ6bGWJG3lQYdPo1B1_Wix2iSy728F8",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_SESSION",
+      "value": "master/f%3A63dbb2f0-1fe5-4eab-9e21-87d2ef1ea1a5%3Armt/d8af4552-8d5b-4afd-b3f0-3ce040365d63",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": 1756320074.685391,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_SESSION_LEGACY",
+      "value": "master/f%3A63dbb2f0-1fe5-4eab-9e21-87d2ef1ea1a5%3Armt/d8af4552-8d5b-4afd-b3f0-3ce040365d63",
+      "domain": "keycloak.burworld.ru",
+      "path": "/realms/master/",
+      "expires": 1756320074.6854,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "X-session-label",
+      "value": "6be319d9714b7d8c",
+      "domain": "keycloak.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "locale",
+      "value": "ru",
+      "domain": "ecsp.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "X-session-label",
+      "value": "4c54f2fa216e7ad1",
+      "domain": "ecsp.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ecsp_session",
+      "value": "XVlA95Qsf9GBjSQWqdJ%2BBb%2BL9KBU0yvY0bTweTS0V1hlqXWl3tnHZwRH2WwnPHfnnHvM0vtA9JcKx73Asgx6HMMf6LFUiQDKesz%2F8CIaGqYHxo5UdtFifTHOWXP9BHpuKNYwRgBACT0%2BbGbX5nbK0c9bh%2BHMmqfz%2FB7xg2fcYVSGLJCmKW52DNYti3JU6eODQHke9nj9SrSnPqeaM9hqgNpvy6O8F%2F7wv3TRUGojGWqWmpI7HjHNfg1mJNotbdWvFj1kk7cawPg8Y4AbIBOBpz4jw4qIFYhwER1uLlUrGB2EbFvegn%2BrDfD2ocoHq9FA8MpC%2BjfYRWC1zWy99Mq73df0pi4QEiiICQ%2Fkp8uEYJU%2BiVVHAtUuzfZxzG6YEc%2BlqK%2FxjE4ZdKg%2F--dsg44E%2BwIoZQY2hf--jdOZv1HhuCIeNs8ji7fT%2FQ%3D%3D",
+      "domain": "ecsp.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

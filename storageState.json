@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "locale",
+      "value": "ru",
+      "domain": "viewd.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "X-session-label",
+      "value": "a39fd6463abb1f67",
+      "domain": "viewd.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_vds_session",
+      "value": "qSi8ai4J%2Bi8ncyhqCOYGlI4VlLfhwp%2FhqYquumBJT0LXm%2B%2BHU0pleTXodlfiiur0dxulneHtrrPiDFk4VtME3oicEMAS6THuHXL86WmBGY%2FWq7xQyaalk%2BJZ61%2FYeG3%2Fb3pvSNOH5sNFTADn16rO9Rr%2Fsl6lRTV1sY15%2BRjDqeDXNpigSd%2BnUHPaD7nE6gQ7IfhKCfu%2BV3KUI%2BacBLcnIF%2Bg04ydlCK5307UiM5N%2FGTbIAXpjrh79GoFsBU6NwzSUGwzvO0BhnOA1tHUT550D26X9J6ZFVg1%2BUfNa4anLnp8zOU2j2yXCqcM2hGJxurQbXap%2B7WVqpiK2J8%2Fl1pw%2B6m45Fm94U6B2qN39AH2zFE4T697gYWGUSw4q2qlQEXhn3xyww%3D%3D--DfvIbiU1ttExHSjB--LcRC7CyaUzXplN7jNyqpbw%3D%3D",
+      "domain": "viewd.dev.burworld.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

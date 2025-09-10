@@ -1,0 +1,31 @@
+import { LANG, PATHS, SUBPATHS } from "./urls";
+import { buildViewdUrl } from "./url_builders";
+
+export const URLS = {
+  // Авторизация
+  SIGN_IN_RU: buildViewdUrl(LANG.RU, SUBPATHS.SIGN_IN),
+  SIGN_IN_EN: buildViewdUrl(LANG.EN, SUBPATHS.SIGN_IN),
+  
+  // Восстановление пароля
+  RESET_PASSWORD_RU: buildViewdUrl(LANG.RU, SUBPATHS.SIGN_UP, SUBPATHS.RESET_PASSWORD),
+  RESET_PASSWORD_EN: buildViewdUrl(LANG.EN, SUBPATHS.SIGN_UP, SUBPATHS.RESET_PASSWORD),
+  
+  // Основные страницы
+  HISTORY_RU: buildViewdUrl(LANG.RU, PATHS.HISTORY),
+  HISTORY_EN: buildViewdUrl(LANG.EN, PATHS.HISTORY),
+
+  USERS_RU: buildViewdUrl(LANG.RU, PATHS.USERS),
+  USERS_EN: buildViewdUrl(LANG.EN, PATHS.USERS),
+
+  DATASTRUCTURE_RU: buildViewdUrl(LANG.RU, PATHS.DATASTRUCTURE),
+  DATASTRUCTURE_EN: buildViewdUrl(LANG.EN, PATHS.DATASTRUCTURE),
+
+  MONITORING_RU: buildViewdUrl(LANG.RU, PATHS.MONITORING),
+  MONITORING_EN: buildViewdUrl(LANG.EN, PATHS.MONITORING),
+
+  SETTINGS_RU: buildViewdUrl(LANG.RU, PATHS.SETTINGS),
+  SETTINGS_EN: buildViewdUrl(LANG.EN, PATHS.SETTINGS),
+
+  ARCHIVE_RU: buildViewdUrl(LANG.RU, PATHS.ARCHIVE),
+  ARCHIVE_EN: buildViewdUrl(LANG.EN, PATHS.ARCHIVE)
+};
